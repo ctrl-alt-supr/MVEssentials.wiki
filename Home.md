@@ -16,3 +16,4 @@
 This is a personal project and is not associated in any way to the creators of the original RPGMaker XP Pokemon Essentials. As far as I know there are not any plans from the Pokemon Essentials developers to get their project ported to the newest RPGMaker engine, so I'm trying to acomplish that in my free time. 
 
  
+ <h2 align="center"><strong>Sorry! Documentation is not available yet!</strong></h2>
