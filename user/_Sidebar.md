@@ -1,6 +1,10 @@
 <ul>
 <li>[[&larr; Go back|Home]]</li>
 <li>[[Documentation for users]]<ul>
-    <li>[[First steps]]</li>
+    <li>[[Creatures]]</li>
+    <li>[[Characters]]</li>
+    <li>[[Battles]]</li>
+    <li>[[Items]]</li>
+    <li>[[Places]]</li>
 </ul></li>
 </ul>
