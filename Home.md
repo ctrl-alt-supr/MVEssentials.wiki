@@ -12,10 +12,7 @@
 >Essentials was developed by numerous people, most notably Flameguru, Poccil and 
 >Maruno. As of 10th July 2011, Maruno is the lead developer and coordinator.
 ><p align="right">Source: <em><a href="http://pokemonessentials.wikia.com/wiki/About">Pokemon Essentials Wiki</a></em></p>
-<<<<<<< HEAD
 
 This is a personal project and is not associated in any way to the creators of the original RPGMaker XP Pokemon Essentials. As far as I know there are not any plans from the Pokemon Essentials developers to get their project ported to the newest RPGMaker engine, so I'm trying to acomplish that in my free time. 
-=======
->>>>>>> c496fcd0afa95100f06ad57f15566bd7a6fc0b06
 
-
+ 
