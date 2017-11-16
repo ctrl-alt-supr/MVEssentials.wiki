@@ -3,6 +3,7 @@
 This page lists all plugins that are included in MVEssentials and a little description of what is their purpose. A link to their documentation (if available) and file in the repository are also included.
 
 
+
 | Name                   | File                  | Description                                                                             |
 | ---------------------- | --------------------- | --------------------------------------------------------------------------------------- |
 | [[PBData]]             | PBData.js             | Contains structures and classes used to work with data from pbs.json files              |
