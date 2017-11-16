@@ -26,7 +26,7 @@ One of the the core ideals of the original Pokémon Essentials for RPGMaker XP i
 >that would be unavailable to non-payers; this includes paying for server costs 
 >or subscriptions, etc.). Optional payments also fall into this category, as 
 >they would still be a source of income even if they were voluntary. Monetised 
->Internet links, such as those provided by ````adf.ly````, are also not allowed. To earn 
+>Internet links, such as those provided by adf.ly, are also not allowed. To earn 
 >money in any way from a game made with Essentials is unacceptable.
 ><p align="right">Source: <em><a href="http://pokemonessentials.wikia.com/wiki/About">Pokemon Essentials Wiki</a></em></p>
 
