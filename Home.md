@@ -30,8 +30,10 @@ One of the the core ideals of the original Pokémon Essentials for RPGMaker XP i
 >money in any way from a game made with Essentials is unacceptable.
 ><p align="right">Source: <em><a href="http://pokemonessentials.wikia.com/wiki/About">Pokemon Essentials Wiki</a></em></p>
 
-I feel this project, as a port of the XP Version of Essentials, should also inherit that philosophy.
+I feel this project, as a port of the XP Version of Essentials, should also inherit that philosophy. 
 
-tl;dr: **No.**
+On the other hand, the new modular system of plugins that RPGMaker MV has brought allows some scripts included in this project to be completelly independent from the Pokemon related code making them useable on other projects. Some of this plugins **may be** available for commercial use. For a list of plugins available for commercial use check this link.
+
+tl;dr: **No**.
 
  <h2 align="center"><strong>Sorry! Documentation is not available yet!</strong></h2>
