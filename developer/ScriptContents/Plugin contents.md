@@ -6,7 +6,7 @@ This page lists all plugins that are included in MVEssentials and a little descr
 
 | Name                   | File                  | Description                                                                             |
 | ---------------------- | --------------------- | --------------------------------------------------------------------------------------- |
-| [[PBSettings]]          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBSettings.js">PBSettings.js</a>         | Some of the more generic settings are set through the plugin parameters of this plugin|
+| [[PBSettings]]          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBSettings.js">PBSettings.js</a>         | Some of the more generic settings are set through the parameters of this plugin      |
 | [[PBData]]             | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBData.js">PBData.js</a>             | Contains structures and classes used to work with data from pbs.json files              |
 | [[PBWindow]]          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBWindow.js">PBWindow.js</a>           | Contains the base classes used for pokemon styled windows                                 |
 | [[PBConnectedMaps]]    | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBConnectedMaps.js">PBConnectedMaps.js</a>     | Simulates seamlessly interconnected maps                                                |
