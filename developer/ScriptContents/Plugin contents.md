@@ -15,4 +15,8 @@ This page lists all plugins that are included in MVEssentials and a little descr
 | [[PBTrainer]]          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBTrainer.js">PBTrainer.js</a>         | Contains the class that defines both, the player and other trainers                       |
 | [[PBScenePauseMenu]]          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBScenePauseMenu.js">PBScenePauseMenu.js</a>         | The pokemon styled pause menu                                |
 | [[PBSettings]]          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBSettings.js">PBSettings.js</a>         | Some of the more generic settings are set through the plugin parameters of this plugin|
+| [[PBTime]]          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBTime.js">PBTime.js</a>         | Controls the flow of time of the game                                                           |
+| [[PBSExporter]]          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBSExporter.js">PBSExporter.js</a>         | Allows to convert some RPMXP Essentials PBS files as RPMMV Essentials compatible pbs.json files    |
+
+
 
