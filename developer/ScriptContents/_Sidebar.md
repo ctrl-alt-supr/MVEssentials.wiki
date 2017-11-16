@@ -1,6 +1,6 @@
 <ul>
     <li>[[Documentation for developers]]<ul>
-        <li>[[Script contents]]<ul>
+        <li>[[Plugin contents]]<ul>
             <li>PBPokemon</li>
         </ul>
         </li>
