@@ -17,6 +17,21 @@ This is a personal project and is not associated in any way to the creators of t
 
 ## Can I use <strong>MVEssentials</strong> for commercial games?
 
-One of the the core ideals of the original Pokémon Essentials for RPGMaker XP is that __Essentials cannot be used to generate money__. As I see it, this should remain being the case in **MVEssentials**
- 
+One of the the core ideals of the original Pokémon Essentials for RPGMaker XP is that *Essentials cannot be used to generate money*.
+
+>Pokémon Essentials was/is created with the sole intent of being absolutely free
+>to use. This means that developers do not have to "buy" Essentials in order to 
+>use it, nor should anyone have to pay money to access or play any game created 
+>with Essentials (either at all or to purchase "perks" or other premium content 
+>that would be unavailable to non-payers; this includes paying for server costs 
+>or subscriptions, etc.). Optional payments also fall into this category, as 
+>they would still be a source of income even if they were voluntary. Monetised 
+>Internet links, such as those provided by ````adf.ly````, are also not allowed. To earn 
+>money in any way from a game made with Essentials is unacceptable.
+><p align="right">Source: <em><a href="http://pokemonessentials.wikia.com/wiki/About">Pokemon Essentials Wiki</a></em></p>
+
+I feel this project, as a port of the XP Version of Essentials, should also inherit that philosophy.
+
+tl;dr: **No.**
+
  <h2 align="center"><strong>Sorry! Documentation is not available yet!</strong></h2>
