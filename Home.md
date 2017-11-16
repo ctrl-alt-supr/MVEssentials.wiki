@@ -15,5 +15,8 @@
 
 This is a personal project and is not associated in any way to the creators of the original RPGMaker XP Pokemon Essentials. As far as I know there are not any plans from the Pokemon Essentials developers to get their project ported to the newest RPGMaker engine, so I'm trying to acomplish that in my free time. 
 
+## Can I use <strong>MVEssentials</strong> for commercial games?
+
+One of the the core ideals of the original Pokémon Essentials for RPGMaker XP is that __Essentials cannot be used to generate money__. As I see it, this should remain being the case in **MVEssentials**
  
  <h2 align="center"><strong>Sorry! Documentation is not available yet!</strong></h2>
