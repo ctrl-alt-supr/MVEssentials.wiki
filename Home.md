@@ -1,4 +1,4 @@
-<h1 align="center"><strong>MVEssentials</strong> Documentation</h1>
+<h1 align="center"><strong>MVEssentials</strong></h1>
 
 ## What is <strong>MVEssentials</strong>?
 
