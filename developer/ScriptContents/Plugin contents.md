@@ -7,5 +7,5 @@ This page lists all plugins that are included in MVEssentials and a little descr
 | ---------------------- | --------------------- | --------------------------------------------------------------------------------------- |
 | [[PBData]]             | PBData.js             | Contains structures and classes used to work with data from pbs.json files              |
 | [[PBConnectedMaps]]    | PBConnectedMaps.js    | Simulates seamlessly interconnected maps                                                |
-| [[PBExperience]]       | PBExperience.js       | lists the experience thresholds for each level for each growth type                     |
+| [[PBExperience]]       | PBExperience.js       | Lists the experience thresholds for each level for each growth type                     |
 | [[PBPokemon]]          | PBPokemon.js          | Contains the class that defines a pokemon                                               |
