@@ -32,7 +32,7 @@ One of the the core ideals of the original Pokémon Essentials for RPGMaker XP i
 
 I feel this project, as a port of the XP Version of Essentials, should also inherit that philosophy. 
 
-On the other hand, the new modular system of plugins that RPGMaker MV has brought allows some scripts included in this project to be completelly independent from the Pokemon related code making them useable on other projects. Some of this plugins **may be** available for commercial use. For a list of plugins available for commercial use check this link.
+On the other hand, the new modular system of plugins that RPGMaker MV has brought allows some scripts included in this project to be completelly independent from the Pokemon related code making them useable on other projects. Some of this plugins **may be** available for commercial use. For a list of plugins available for commercial use check [[this link|Plugins for commercial use]].
 
 tl;dr: **No**.
 
