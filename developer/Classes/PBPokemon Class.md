@@ -22,7 +22,8 @@ Mehods that can be directly called and not from a PBPokemon instance.
         <td>Returns a new ready to use instance of PBPokemon.</td>
     </tr>
     <tr>
-        <td colspan="4">Three</td>
+        <td>Options</td>
+        <td colspan="3">Three</td>
     </tr>
 </table>
 
