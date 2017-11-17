@@ -19,11 +19,8 @@ Mehods that can be directly called and not from a PBPokemon instance.
         <td>factory.new(options)</td>
         <td>PBPokemon</td>
         <td>An options object as explained below</td>
-        <td>Returns a new ready to use instance of PBPokemon.</td>
-    </tr>
-    <tr>
-        <td>Options</td>
-        <td colspan="3">Three</td>
+        <td>Returns a new ready to use instance of PBPokemon.<br>
+        Options should be an object that can have the following properties:<br><strong>specie:</strong> The id of the specie as defined in pokemon.pbs.json.<br><strong>level:</strong> The level of the pokemon.<br><strong>trainer:</strong> A PBTrainer instance. The trainer for the pokemon, if required.<br><strong>wit_moves:</strong> A boolean telling wether you want the new pokemon instance to have moves or not.</td>
     </tr>
 </table>
 
