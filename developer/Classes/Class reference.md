@@ -1,9 +1,9 @@
 <h1 align="center"><strong>MVEssentials</strong> Documentation for Developers</h1>
 <h2 align="center">Class reference</h2>
-This page is intended to be a listing of all available classes in the MVEssentials. A link to the documentation for that class and to the source file in the repository is provided for each entry along with a small description of its purpose in the game.
+This page is intended to be a listing of all available classes in the MVEssentials. A link to the documentation for that class and to the source file where its defined in the repository is provided for each entry along with a small description of its purpose in the game.
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
 | Name                   | File                  | Description                                                                             |
 | ---------------------- | --------------------- | --------------------------------------------------------------------------------------- |
-| <a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBSettings-Plugin" >PBSettings</a>                                           |                                             <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBSettings.js">PBSettings.js</a>                              |                                             Some of the more generic settings are set through the parameters of this plugin                                                          |
+| <a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBSettings-Class" >PBSettings</a>                                            |                                             <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBSettings.js">PBSettings.js</a>                              |                                             Some of the more generic settings are set through the parameters of this plugin                                                          |
