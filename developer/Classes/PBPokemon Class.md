@@ -6,5 +6,5 @@ Defines a pokemon and contains all information relative to it (current stats, ha
 ### Methods
 
 | Signature              | Returns               | Parameters         | Explanation         |
-| ---------------------- | --------------------- | ------------------ | ------------------- | --------------- |
+| ---------------------- | --------------------- | ------------------ | ------------------- |
 | level([number=null])   | Number                | A positive integer or nothing  |   Returns the current level of the Pokemon. If a parameter is provided, the level of the pokemon will be set to that value before returning |
