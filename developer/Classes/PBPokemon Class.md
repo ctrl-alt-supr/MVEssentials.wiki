@@ -5,9 +5,6 @@ Defines a pokemon and contains all information relative to it (current stats, ha
 
 ### Methods
 
-| Signature              | Returns               | Parameters         | Explanation         | Example         |
+| Signature              | Returns               | Parameters         | Explanation         |
 | ---------------------- | --------------------- | ------------------ | ------------------- | --------------- |
-| level([number=null])   | Number                | A positive integer or nothing  |   Returns the current level of the Pokemon. If a parameter is provided, the level of the pokemon will be set to that value before returning | ```javascript
-var pokeLevel=poke.level() //Sets pokeLevel's value to the level of the pokemon
-poke.level(pokeLevel) //Sets the level of the pokemon to pokeLevel's value
-```
+| level([number=null])   | Number                | A positive integer or nothing  |   Returns the current level of the Pokemon. If a parameter is provided, the level of the pokemon will be set to that value before returning |
