@@ -17,7 +17,9 @@ This page lists all plugins that are included in MVEssentials and a little descr
 | <a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBTrainer-Plugin" >PBTrainer</a>         | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBTrainer.js">PBTrainer.js</a>         | Contains the class that defines both, the player and other trainers               |
 | <a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBScenePauseMenu-Plugin" >PBScenePauseMenu</a>          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBScenePauseMenu.js">PBScenePauseMenu.js</a>         | The pokemon styled pause menu                                |
 | <a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBTime-Plugin" >PBTime</a>       | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBTime.js">PBTime.js</a>         | Controls the flow of time of the game                                                      |
+| <a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBField-Plugin" >PBField</a>          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBField.js">PBField.js</a>   | Contains methods, classes and settings relative to most of the things happening in the overworld |
 | <a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBSExporter-Plugin" >PBSExporter</a>          | <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBSExporter.js">PBSExporter.js</a>   | Allows to convert RPMXP Essentials PBS files as RPMMV Essentials compatible json  |
+
 
 
 
