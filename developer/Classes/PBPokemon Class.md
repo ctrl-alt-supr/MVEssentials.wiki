@@ -6,5 +6,5 @@ Defines a pokemon and contains all information relative to it (current stats, ha
 ### Methods
 
 | Signature              | Returns               | Parameters         | Explanation         | Example         |
-| ---------------------- | --------------------- | ------------------ | ------------------- | ----------------------------------------------- |
-|   <a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBPokemon-Class" >PBPokemon</a>                                            |                                               <a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBPokemon.js">PBPokemon.js</a>                              |                                               Defines a pokemon and contains all information relative to it (current stats, happiness, moves...)                                     |
+| ---------------------- | --------------------- | ------------------ | ------------------- | --------------- |
+| level([number=null])   | Number                | A positive integer or nothing  |   Returns the current level of the Pokemon. If a parameter is provided, the level of the pokemon will be set to that value before returning | a
