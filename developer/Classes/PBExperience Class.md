@@ -43,6 +43,13 @@ An static class providing access to methods for experience and level calculation
         <td><strong>currentExp:</strong> An integer. The current experience of the pokemon.<br><strong>expGain:</strong> An integer. The amount of experience to increase currentExp by.<br><strong>growth:</strong> An integer. The id of the growth type the pokemon has. Available options are: medium(0), erratic(1), fluctuating(2), parabolic(3), fast(4) and slow(5).</td>
         <td>Returns currentExp with expGain added ensuring that the return value doesn't exceed the maximum experience for the given growth</td>
     </tr>
+    <tr>
+        <td>getLevelFromExp(exp, growth)</td>
+        <td>Number</td>
+        <td><strong>exp:</strong> An integer. The experience of the pokemon.<br><strong>growth:</strong> An integer. The id of the growth type the pokemon has. Available options are: medium(0), erratic(1), fluctuating(2), parabolic(3), fast(4) and slow(5).</td>
+        <td>Returns the level a pokemon should have for the amount of experience and growth rate provided</td>
+    </tr>
+    
     
 </table>
 
