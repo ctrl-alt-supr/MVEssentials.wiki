@@ -16,6 +16,11 @@ This page is intended to be a listing of all available classes in the MVEssentia
         <td>Defines a pokemon and contains all information relative to it (current stats, happiness, moves...)</td>
     </tr>
     <tr>
+        <td><a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBExperience-Class" >PBExperience</a></td>
+        <td><a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBExperience.js">PBExperience.js</a></td>
+        <td>An static class providing access to methods for experience and level calculations</td>
+    </tr>
+    <tr>
         <td><a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBDataManager-Class" >PBDataManager</a></td>
         <td><a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBData.js">PBData.js</a></td>
         <td>An static class in charge of loading the contents of all .pbs.json files.</td>
