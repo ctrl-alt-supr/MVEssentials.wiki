@@ -16,6 +16,11 @@ This page is intended to be a listing of all available classes in the MVEssentia
         <td>Defines a pokemon and contains all information relative to it (current stats, happiness, moves...)</td>
     </tr>
     <tr>
+        <td><a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBTrainer-Class" >PBTrainer</a></td>
+        <td><a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBTrainer.js">PBTrainer.js</a></td>
+        <td>Defines a trainer and contains most of the information relative to him/her (money, gender, pokedex ownership...)</td>
+    </tr>
+    <tr>
         <td><a href="https://github.com/ctrl-alt-supr/MVEssentials/wiki/PBExperience-Class" >PBExperience</a></td>
         <td><a href="https://github.com/ctrl-alt-supr/MVEssentials/blob/master/plugins/PBExperience.js">PBExperience.js</a></td>
         <td>An static class providing access to methods for experience and level calculations</td>
