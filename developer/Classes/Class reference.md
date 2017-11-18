@@ -2,6 +2,7 @@
 <h2 align="center">Class reference</h2>
 This page is intended to be a listing of all available classes in the MVEssentials. A link to the documentation for that class and to the source file where its defined in the repository is provided for each entry along with a small description of its purpose in the game.
 
+-----------------------------------------------------
 
 <table>
     <tr>
